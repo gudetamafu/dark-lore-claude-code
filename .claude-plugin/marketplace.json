@@ -1,0 +1,12 @@
+{
+  "name": "dark-lore",
+  "owner": { "name": "Captain H. Barter" },
+  "description": "Themes for Claude Code from the Dark Lore BBS tavern at darklorebbs.com.",
+  "plugins": [
+    {
+      "name": "darklore-tavern",
+      "source": "./",
+      "description": "Dark Lore BBS look: an island tavern at sunset, lit by one amber lantern."
+    }
+  ]
+}

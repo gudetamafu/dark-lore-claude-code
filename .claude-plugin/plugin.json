@@ -1,0 +1,10 @@
+{
+  "name": "darklore-tavern",
+  "version": "0.1.0",
+  "description": "Dark Lore BBS look: an island tavern at sunset, lit by one amber lantern.",
+  "author": { "name": "Captain H. Barter", "url": "https://www.darklorebbs.com" },
+  "homepage": "https://www.darklorebbs.com",
+  "repository": "https://github.com/gudetamafu/dark-lore-claude-code",
+  "license": "MIT",
+  "keywords": ["theme", "mod", "desktop", "backdrop", "tavern"]
+}

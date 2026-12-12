@@ -60,7 +60,11 @@ The mod's own code is under the MIT licence ([`LICENSE`](LICENSE)). `hooks/make-
 
 ## Also from the tavern
 
-[Dark Lore](https://community.obsidian.md/themes/dark-lore), the same tavern as a theme for Obsidian.
+- [Dark Lore](https://community.obsidian.md/themes/dark-lore), the same tavern as a theme for Obsidian.
+- [Where Was I](https://github.com/gudetamafu/where-was-i), a plugin for Obsidian: open your vault and see where you left off and what's next.
+- [Review Adjudicator](https://github.com/gudetamafu/review-adjudicator), a method and a small script for ruling on an AI's review one finding at a time.
+
+How each was made is in the loft at [darklorebbs.com](https://www.darklorebbs.com/loft).
 
 ## Coffee
 
